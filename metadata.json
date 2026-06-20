@@ -1,0 +1,6 @@
+{
+  "name": "Shalimar Garden Party Lawn",
+  "description": "Shahjahanpur's Most Prestigious Wedding & Celebration Destination",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
